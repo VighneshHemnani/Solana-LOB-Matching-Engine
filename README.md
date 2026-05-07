@@ -1,8 +1,8 @@
-# Solana LOB Matching Engine
+# HFT Matching Engine
 
-A low-latency, containerized **Limit Order Book (LOB) matching engine** built for high-throughput order flow — benchmarked against simulated SOL/USD price action. The core matching logic is written in Go for deterministic, sub-microsecond execution, with Redis as the in-process message bus between a Python gateway and the engine.
+A low-latency, containerized **Limit Order Book (LOB) matching engine** built for high-throughput order flow — benchmarked against simulated SOL/USD price action. The core matching logic is written in Go for deterministic execution, with Redis as the in-process message bus between a Python gateway and the engine.
 
-Designed as an infrastructure reference for teams building on-chain execution layers, co-location systems, or off-chain clearing services for Solana-based markets.
+Built as an infrastructure reference and educational foundation for Solana-based off-chain clearing systems, co-location architectures, and DEX execution layers.
 
 ---
 
